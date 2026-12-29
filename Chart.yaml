@@ -19,5 +19,5 @@ annotations:
   # camoufoxVersion controls the Camoufox browser image tag:
   #   main:    "camoufox-1.0.0"      → kamasalyamov/livellm-browser:camoufox-1.0.0
   #   develop: "dev-camoufox-1.0.0"  → kamasalyamov/livellm-browser:dev-camoufox-1.0.0
-  controllerVersion: "dev-controller-2.6.3"
+  controllerVersion: "dev-controller-2.6.4"
   camoufoxVersion: "dev-camoufox-1.0.1"
